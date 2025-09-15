@@ -1,0 +1,6 @@
+lexer_tests 1 0.0882061
+LexerTests 6 0.00135122
+ParserTests 6 0.00140415
+SemanticTests 3 0.0020859
+IRTests 2 0.00308265
+---

@@ -1,0 +1,96 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "compilerlearn",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "compilerlearn::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-compilerlearn-Debug-bb3b2b4e17836174b347.json",
+					"name" : "compilerlearn",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ir_tests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ir_tests-Debug-9d92c6031711f9a72f22.json",
+					"name" : "ir_tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lexer_tests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lexer_tests-Debug-9e349802d06d650bc7c9.json",
+					"name" : "lexer_tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "parser_tests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-parser_tests-Debug-e6fc16552f79658ac33d.json",
+					"name" : "parser_tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "semantic_tests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-semantic_tests-Debug-ff2840db343d4157be36.json",
+					"name" : "semantic_tests",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/MUSTA/CLionProjects/compilerlearn/cmake-build-debug",
+		"source" : "C:/Users/MUSTA/CLionProjects/compilerlearn"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

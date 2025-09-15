@@ -1,0 +1,8 @@
+C:/Users/MUSTA/CLionProjects/compilerlearn/cmake-build-debug/CMakeFiles/compilerlearn.dir
+C:/Users/MUSTA/CLionProjects/compilerlearn/cmake-build-debug/CMakeFiles/lexer_tests.dir
+C:/Users/MUSTA/CLionProjects/compilerlearn/cmake-build-debug/CMakeFiles/parser_tests.dir
+C:/Users/MUSTA/CLionProjects/compilerlearn/cmake-build-debug/CMakeFiles/semantic_tests.dir
+C:/Users/MUSTA/CLionProjects/compilerlearn/cmake-build-debug/CMakeFiles/ir_tests.dir
+C:/Users/MUSTA/CLionProjects/compilerlearn/cmake-build-debug/CMakeFiles/test.dir
+C:/Users/MUSTA/CLionProjects/compilerlearn/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/MUSTA/CLionProjects/compilerlearn/cmake-build-debug/CMakeFiles/rebuild_cache.dir
