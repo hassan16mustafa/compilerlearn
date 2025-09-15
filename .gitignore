@@ -1,0 +1,37 @@
+# Build directories
+/build/
+/cmake-build-debug/
+/cmake-build-release/
+
+# CLion / JetBrains project files
+.idea/
+
+# Compiled object files
+*.o
+*.obj
+*.lo
+*.la
+*.al
+*.libs
+*.so
+*.so.*
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Logs
+*.log
+
+# Misc
+*.swp
+*.DS_Store
