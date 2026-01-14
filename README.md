@@ -112,7 +112,5 @@ STORE y, t1
 * Hook into LLVM for code generation to x86-64.
 * Implement basic optimizations.
 
-## License
 
-MIT
 
